@@ -385,10 +385,18 @@
 
   .learning-slider .cycle-badge {
     position: absolute;
-    top: 60px;
+    top: 40px;
     right: 20px;
     width: 100px;
     height: 100px;
+  }
+
+  .hover-header .card-title {
+    max-width: 70%;
+  }
+
+  .hover-header .card-desc {
+    max-width: 60%;
   }
 
   /*community*/

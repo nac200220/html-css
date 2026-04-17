@@ -543,6 +543,7 @@ header {
 
 .hover-header .card-title {
   font-size: 32px;
+  margin-top: 0;
   margin-bottom: 16px;
   line-height: 100%;
   font-weight: 400;
@@ -555,7 +556,7 @@ header {
   font-size: 16px;
   opacity: 0.8;
   font-family: "Urbanist", sans-serif;
-  max-width: 80%;
+  max-width: 60%;
 }
 
 .learning-slider .card-hover-overlay {
@@ -584,7 +585,7 @@ header {
 }
 
 .learning-slider .card-hover-overlay.orange {
-  background-color: #f7662c;
+  background-color: #df6f3f;
 }
 
 @media (min-width: 769px) {
@@ -599,7 +600,7 @@ header {
 
 .learning-slider .cycle-badge {
   position: absolute;
-  top: 50px;
+  top: 40px;
   right: 15px;
   width: 110px;
   height: 110px;
