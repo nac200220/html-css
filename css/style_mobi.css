@@ -4,6 +4,7 @@
   }
 
   /*header*/
+
   .header-logo {
     padding: 0 20px;
     height: 80px;
@@ -203,19 +204,11 @@
     margin-top: 12px;
     text-align: center;
     padding: 18px 0;
-    border-radius: 4px;
     margin-bottom: 10px;
-  }
-
-  .header-main .header-link a {
-    color: #5381a9;
-    font-weight: 600;
-    font-size: 14px;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 8px;
-    text-decoration: none;
   }
 
   /*about-us*/
@@ -670,7 +663,6 @@
   }
 
   /*support*/
-
   .support-layout {
     display: flex;
     flex-direction: column;
