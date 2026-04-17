@@ -1284,6 +1284,7 @@ header {
 .support .support-desc {
   max-width: 600px;
   font-size: 40px;
+  margin-left: -15px;
 }
 
 .support i {
@@ -1298,10 +1299,26 @@ header {
   display: inline-block;
   text-decoration: none;
   border: none;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.support .partner-heading::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #df6f3f;
+  transform: translateY(100%);
+  transition: transform 0.2s ease;
+  z-index: -1;
+}
+
+.support .partner-heading:hover::before {
+  transform: translateY(0);
 }
 
 .support .partner-heading:hover {
-  background-color: #df6f3f;
   color: #fff;
 }
 

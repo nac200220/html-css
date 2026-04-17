@@ -683,6 +683,7 @@
   .support .support-desc {
     order: 1;
     font-size: 32px;
+    margin-left: 0;
   }
 
   .sponsorship-pportunities {
