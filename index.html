@@ -16,6 +16,7 @@
       referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style_tablet.css" />
     <link rel="stylesheet" href="css/style_mobi.css" />
   </head>
   <body>
@@ -41,32 +42,36 @@
           <button type="submit">Donate</button>
         </div>
       </div>
-      <div class="header-main">
-        <h1 class="header-title">Torah. Community. Connection.</h1>
-
-        <div class="mid-group">
-          <p class="header-subtitle">
-            A vibrant hub for Torah learning in the Englewood community.
-          </p>
-
-          <div class="stat-group">
-            <div class="image-avata">
-              <img src="image/avata1.png" alt="" class="stat-icon" />
-              <img src="image/avata2.png" alt="" class="stat-icon" />
-              <img src="image/avata3.png" alt="" class="stat-icon" />
-              <img src="image/avata4.png" alt="" class="stat-icon" />
-            </div>
-            <p class="stat-text">Over 70 active participants</p>
-          </div>
-        </div>
-
-        <a href="" class="header-link"
-          ><span>Join Our Community</span>
-          <i class="fa-solid fa-arrow-right"></i
-        ></a>
-      </div>
     </header>
     <main>
+      <section class="hero-banner">
+        <div class="hero-content">
+          <h1 class="hero-title">Torah. Community. Connection.</h1>
+          <div class="hero-inner">
+            <div class="hero-body">
+              <p class="hero-subtitle">
+                A vibrant hub for Torah learning in the Englewood community.
+              </p>
+
+              <div class="hero-stats">
+                <div class="hero-avatars">
+                  <img src="image/avata1.png" alt="" />
+                  <img src="image/avata2.png" alt="" />
+                  <img src="image/avata3.png" alt="" />
+                  <img src="image/avata4.png" alt="" />
+                </div>
+                <p class="hero-stat-text">Over 70 active participants</p>
+              </div>
+            </div>
+
+            <a href="" class="hero-cta">
+              <span>Join Our Community</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- about-us -->
       <section class="about-us" id="about-us">
         <div class="about-head">
           <div class="container">
@@ -88,22 +93,22 @@
         <div class="about-main">
           <div class="stats">
             <div class="stats-item">
-              <div class="stats-number">70+</div>
+              <div class="stats-number" data-target="70">70+</div>
               <div class="stats-title">Active Participants</div>
             </div>
 
             <div class="stats-item">
-              <div class="stats-number">6</div>
+              <div class="stats-number" data-target="6">6</div>
               <div class="stats-title">Rabbinic Leadership</div>
             </div>
 
             <div class="stats-item">
-              <div class="stats-number">10+</div>
+              <div class="stats-number" data-target="10">10+</div>
               <div class="stats-title">Weekly classes</div>
             </div>
 
             <div class="stats-item">
-              <div class="stats-number">2019</div>
+              <div class="stats-number" data-target="2019">2019</div>
               <div class="stats-title">Year founded</div>
             </div>
           </div>
@@ -129,7 +134,7 @@
               <div class="inner-box">
                 <div class="inner-item">
                   <div class="inner-icon">
-                    <img src="image/about_us_icon1.png" alt="" />
+                    <img src="image/about_us_icon1.svg" alt="" />
                   </div>
                   <div class="inner-title">Inclusive Programming</div>
                   <div class="inner-desc">
@@ -139,7 +144,7 @@
 
                 <div class="inner-item">
                   <div class="inner-icon">
-                    <img src="image/about_us_icon2.png" alt="" />
+                    <img src="image/about_us_icon2.svg" alt="" />
                   </div>
                   <div class="inner-title">Flexible Learning</div>
                   <div class="inner-desc">
@@ -149,7 +154,7 @@
 
                 <div class="inner-item">
                   <div class="inner-icon">
-                    <img src="image/about_us_icon3.png" alt="" />
+                    <img src="image/about_us_icon3.svg" alt="" />
                   </div>
                   <div class="inner-title">High-Impact Classes</div>
                   <div class="inner-desc">
@@ -159,7 +164,7 @@
 
                 <div class="inner-item">
                   <div class="inner-icon">
-                    <img src="image/about_us_icon4.png" alt="" />
+                    <img src="image/about_us_icon4.svg" alt="" />
                   </div>
                   <div class="inner-title">Community Events</div>
                   <div class="inner-desc">
@@ -177,292 +182,288 @@
 
       <!--learning-slider-->
       <section class="learning-slider" id="learning-slider">
-        <div class="container">
-          <p class="head-label">Learning Library</p>
-          <h2 class="head-title">
-            Daily & Weekly <i class="text-blue">Learning</i>
-          </h2>
-          <div class="slider-wrap">
-            <div class="swiper mySwiper">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide card-item">
-                  <div class="badge badge-dark">Daily Learning</div>
-                  <div class="card-image">
-                    <img src="image/learning-library1.png" alt="Learning" />
-                    <div class="card-hover-overlay dark">
-                      <div class="hover-header">
-                        <h3 class="card-title">
-                          Morning Shiurim & Chavruta Learning
-                        </h3>
-                        <p class="card-desc">
-                          Begin your day with structured Torah study
-                        </p>
-                      </div>
-
-                      <div class="cycle-badge dark">
-                        <span>Last cycle</span>
-                        <span>Winter 2025</span>
-                      </div>
-
-                      <div class="info-table">
-                        <div class="info-row">
-                          <span>Audience</span>
-                          <span>All Levels</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Format</span>
-                          <span>Group & Pairs</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Pace</span>
-                          <span>Daily • 90 min</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Library</span>
-                          <span>18 recorded sessions</span>
-                        </div>
-                      </div>
-
-                      <a href="/" class="watch-btn orange">
-                        Watch class <i class="fa-solid fa-arrow-right"></i>
-                      </a>
-                      <button class="hide-detail">Hide details</button>
-                    </div>
-
-                    <div class="card-overlay overlay-dark">
+        <p class="head-label">Learning Library</p>
+        <h2 class="head-title">
+          Daily & Weekly <i class="text-blue">Learning</i>
+        </h2>
+        <div class="slider-wrap">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide card-item">
+                <div class="badge badge-dark">Daily Learning</div>
+                <div class="card-image">
+                  <img src="image/learning-library1.png" alt="Learning" />
+                  <div class="card-hover-overlay dark">
+                    <div class="hover-header">
                       <h3 class="card-title">
                         Morning Shiurim & Chavruta Learning
                       </h3>
                       <p class="card-desc">
                         Begin your day with structured Torah study
                       </p>
-                      <button class="show-detail">Show detail</button>
                     </div>
+
+                    <div class="cycle-badge dark">
+                      <span>Last cycle</span>
+                      <span>Winter 2025</span>
+                    </div>
+
+                    <div class="info-table">
+                      <div class="info-row">
+                        <span>Audience</span>
+                        <span>All Levels</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Format</span>
+                        <span>Group & Pairs</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Pace</span>
+                        <span>Daily • 90 min</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Library</span>
+                        <span>18 recorded sessions</span>
+                      </div>
+                    </div>
+
+                    <a href="/" class="watch-btn orange">
+                      Watch class <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button class="hide-detail">Hide details</button>
+                  </div>
+
+                  <div class="card-overlay overlay-dark">
+                    <h3 class="card-title">
+                      Morning Shiurim & Chavruta Learning
+                    </h3>
+                    <p class="card-desc">
+                      Begin your day with structured Torah study
+                    </p>
+                    <button class="show-detail">Show detail</button>
                   </div>
                 </div>
+              </div>
 
-                <div class="swiper-slide card-item">
-                  <div class="badge badge-blue">Advanced Study</div>
+              <div class="swiper-slide card-item">
+                <div class="badge badge-blue">Advanced Study</div>
 
-                  <div class="card-image">
-                    <img src="image/learning-library2.png" alt="Advanced" />
+                <div class="card-image">
+                  <img src="image/learning-library2.png" alt="Advanced" />
 
-                    <div class="card-hover-overlay blue">
-                      <div class="hover-header">
-                        <h3 class="card-title">Gemara & Halacha Classes</h3>
-                        <p class="card-desc">
-                          Explore deep Torah insights with leading Rabbanim
-                        </p>
-                      </div>
-
-                      <div class="cycle-badge blue">
-                        <span>Last cycle</span>
-                        <span>Winter 2025</span>
-                      </div>
-
-                      <div class="info-table">
-                        <div class="info-row">
-                          <span>Audience</span>
-                          <span>Intermediate+</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Format</span>
-                          <span>Shiur (Lecture-based)</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Pace</span>
-                          <span>Weekly • Evening sessions</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Library</span>
-                          <span>12 recorded sessions</span>
-                        </div>
-                      </div>
-
-                      <a href="/" class="watch-btn dark">
-                        Watch class <i class="fa-solid fa-arrow-right"></i>
-                      </a>
-                      <button class="hide-detail">Hide details</button>
-                    </div>
-
-                    <div class="card-overlay overlay-blue">
+                  <div class="card-hover-overlay blue">
+                    <div class="hover-header">
                       <h3 class="card-title">Gemara & Halacha Classes</h3>
                       <p class="card-desc">
                         Explore deep Torah insights with leading Rabbanim
                       </p>
-                      <button class="show-detail">Show detail</button>
                     </div>
+
+                    <div class="cycle-badge blue">
+                      <span>Last cycle</span>
+                      <span>Winter 2025</span>
+                    </div>
+
+                    <div class="info-table">
+                      <div class="info-row">
+                        <span>Audience</span>
+                        <span>Intermediate+</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Format</span>
+                        <span>Shiur (Lecture-based)</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Pace</span>
+                        <span>Weekly • Evening sessions</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Library</span>
+                        <span>12 recorded sessions</span>
+                      </div>
+                    </div>
+
+                    <a href="/" class="watch-btn dark">
+                      Watch class <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button class="hide-detail">Hide details</button>
+                  </div>
+
+                  <div class="card-overlay overlay-blue">
+                    <h3 class="card-title">Gemara & Halacha Classes</h3>
+                    <p class="card-desc">
+                      Explore deep Torah insights with leading Rabbanim
+                    </p>
+                    <button class="show-detail">Show detail</button>
                   </div>
                 </div>
+              </div>
 
-                <div class="swiper-slide card-item">
-                  <div class="badge badge-orange">Age-Specific</div>
-                  <div class="card-image">
-                    <img src="image/learning-library3.png" alt="Youth" />
-                    <div class="card-hover-overlay orange">
-                      <div class="hover-header">
-                        <h3 class="card-title">
-                          Young Adults & Youth Learning Groups
-                        </h3>
-                        <p class="card-desc">
-                          Tailored programming for students and professionals
-                        </p>
-                      </div>
-
-                      <div class="cycle-badge orange">
-                        <span>Last cycle</span>
-                        <span>Winter 2025</span>
-                      </div>
-
-                      <div class="info-table">
-                        <div class="info-row">
-                          <span>Audience</span>
-                          <span>Students & Young Professionals</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Format</span>
-                          <span>Small Groups</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Pace</span>
-                          <span>Previous group cycles available</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Library</span>
-                          <span>12 recorded sessions</span>
-                        </div>
-                      </div>
-
-                      <a href="#" class="watch-btn dark">
-                        Watch class <i class="fa-solid fa-arrow-right"></i>
-                      </a>
-                      <button class="hide-detail">Hide details</button>
-                    </div>
-                    <div class="card-overlay overlay-orange">
+              <div class="swiper-slide card-item">
+                <div class="badge badge-orange">Age-Specific</div>
+                <div class="card-image">
+                  <img src="image/learning-library3.png" alt="Youth" />
+                  <div class="card-hover-overlay orange">
+                    <div class="hover-header">
                       <h3 class="card-title">
                         Young Adults & Youth Learning Groups
                       </h3>
                       <p class="card-desc">
                         Tailored programming for students and professionals
                       </p>
-                      <button class="show-detail">Show detail</button>
                     </div>
+
+                    <div class="cycle-badge orange">
+                      <span>Last cycle</span>
+                      <span>Winter 2025</span>
+                    </div>
+
+                    <div class="info-table">
+                      <div class="info-row">
+                        <span>Audience</span>
+                        <span>Students & Young Professionals</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Format</span>
+                        <span>Small Groups</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Pace</span>
+                        <span>Previous group cycles available</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Library</span>
+                        <span>12 recorded sessions</span>
+                      </div>
+                    </div>
+
+                    <a href="#" class="watch-btn dark">
+                      Watch class <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button class="hide-detail">Hide details</button>
                   </div>
-                </div>
-
-                <div class="swiper-slide card-item">
-                  <div class="badge badge-dark">Specialized Program</div>
-                  <div class="card-image">
-                    <img src="image/learning-library4.png" alt="Youth" />
-                    <div class="card-hover-overlay dark">
-                      <div class="hover-header">
-                        <h3 class="card-title">Women's Torah Learning</h3>
-                        <p class="card-desc">
-                          A dedicated series of engaging classes for women
-                        </p>
-                      </div>
-
-                      <div class="cycle-badge dark">
-                        <span>Last cycle</span>
-                        <span>Fail 2025</span>
-                      </div>
-
-                      <div class="info-table">
-                        <div class="info-row">
-                          <span>Audience</span>
-                          <span>Women All Levels</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Format</span>
-                          <span>Group Learning</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Pace</span>
-                          <span>Weekly Flexible schedule</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Library</span>
-                          <span>Multiple learning series</span>
-                        </div>
-                      </div>
-
-                      <a href="#" class="watch-btn orange">
-                        Watch class <i class="fa-solid fa-arrow-right"></i>
-                      </a>
-                      <button class="hide-detail">Hide details</button>
-                    </div>
-
-                    <div class="card-overlay overlay-dark">
-                      <h3 class="card-title">Women's Torah Learning</h3>
-                      <p class="card-desc">
-                        A dedicated series of engaging classes for women
-                      </p>
-                      <button class="show-detail">Show detail</button>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="swiper-slide card-item">
-                  <div class="badge badge-blue">Individual Study</div>
-                  <div class="card-image">
-                    <img src="image/learning-library5.png" alt="Youth" />
-                    <div class="card-hover-overlay blue">
-                      <div class="hover-header">
-                        <h3 class="card-title">
-                          Personalized Chavruta Learning
-                        </h3>
-                        <p class="card-desc">
-                          One-on-one sessions available throughout the day
-                        </p>
-                      </div>
-
-                      <div class="cycle-badge blue">
-                        <span>Ongoing</span>
-                      </div>
-
-                      <div class="info-table">
-                        <div class="info-row">
-                          <span>Audience</span>
-                          <span>All Levels</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Format</span>
-                          <span>One-on-One Chavruta</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Pace</span>
-                          <span>Flexible. By arrangement</span>
-                        </div>
-                        <div class="info-row">
-                          <span>Library</span>
-                          <span>Ongoing learning tracks</span>
-                        </div>
-                      </div>
-
-                      <a href="#" class="watch-btn dark">
-                        Watch class <i class="fa-solid fa-arrow-right"></i>
-                      </a>
-                      <button class="hide-detail">Hide details</button>
-                    </div>
-                    <div class="card-overlay overlay-blue">
-                      <h3 class="card-title">Personalized Chavruta Learning</h3>
-                      <p class="card-desc">
-                        One-on-one sessions available throughout the day
-                      </p>
-                      <button class="show-detail">Show detail</button>
-                    </div>
+                  <div class="card-overlay overlay-orange">
+                    <h3 class="card-title">
+                      Young Adults & Youth Learning Groups
+                    </h3>
+                    <p class="card-desc">
+                      Tailored programming for students and professionals
+                    </p>
+                    <button class="show-detail">Show detail</button>
                   </div>
                 </div>
               </div>
 
-              <div class="swiper-pagination"></div>
+              <div class="swiper-slide card-item">
+                <div class="badge badge-dark">Specialized Program</div>
+                <div class="card-image">
+                  <img src="image/learning-library4.png" alt="Youth" />
+                  <div class="card-hover-overlay dark">
+                    <div class="hover-header">
+                      <h3 class="card-title">Women's Torah Learning</h3>
+                      <p class="card-desc">
+                        A dedicated series of engaging classes for women
+                      </p>
+                    </div>
+
+                    <div class="cycle-badge dark">
+                      <span>Last cycle</span>
+                      <span>Fail 2025</span>
+                    </div>
+
+                    <div class="info-table">
+                      <div class="info-row">
+                        <span>Audience</span>
+                        <span>Women All Levels</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Format</span>
+                        <span>Group Learning</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Pace</span>
+                        <span>Weekly Flexible schedule</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Library</span>
+                        <span>Multiple learning series</span>
+                      </div>
+                    </div>
+
+                    <a href="#" class="watch-btn orange">
+                      Watch class <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button class="hide-detail">Hide details</button>
+                  </div>
+
+                  <div class="card-overlay overlay-dark">
+                    <h3 class="card-title">Women's Torah Learning</h3>
+                    <p class="card-desc">
+                      A dedicated series of engaging classes for women
+                    </p>
+                    <button class="show-detail">Show detail</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide card-item">
+                <div class="badge badge-blue">Individual Study</div>
+                <div class="card-image">
+                  <img src="image/learning-library5.png" alt="Youth" />
+                  <div class="card-hover-overlay blue">
+                    <div class="hover-header">
+                      <h3 class="card-title">Personalized Chavruta Learning</h3>
+                      <p class="card-desc">
+                        One-on-one sessions available throughout the day
+                      </p>
+                    </div>
+
+                    <div class="cycle-badge blue">
+                      <span>Ongoing</span>
+                    </div>
+
+                    <div class="info-table">
+                      <div class="info-row">
+                        <span>Audience</span>
+                        <span>All Levels</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Format</span>
+                        <span>One-on-One Chavruta</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Pace</span>
+                        <span>Flexible. By arrangement</span>
+                      </div>
+                      <div class="info-row">
+                        <span>Library</span>
+                        <span>Ongoing learning tracks</span>
+                      </div>
+                    </div>
+
+                    <a href="#" class="watch-btn dark">
+                      Watch class <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button class="hide-detail">Hide details</button>
+                  </div>
+                  <div class="card-overlay overlay-blue">
+                    <h3 class="card-title">Personalized Chavruta Learning</h3>
+                    <p class="card-desc">
+                      One-on-one sessions available throughout the day
+                    </p>
+                    <button class="show-detail">Show detail</button>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="swiper-button-next learning-next">
-              <i class="fa-solid fa-arrow-right"></i>
-            </div>
-            <div class="swiper-button-prev learning-prev">
-              <i class="fa-solid fa-arrow-left"></i>
-            </div>
+
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="swiper-button-next learning-next">
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+          <div class="swiper-button-prev learning-prev">
+            <i class="fa-solid fa-arrow-left"></i>
           </div>
         </div>
       </section>
@@ -477,6 +478,7 @@
 
         <div class="section-main">
           <div class="inner-box inner-box-one">
+            <img class="hidden-img" src="image/community1.png" alt="" />
             <div class="inner-content">
               <div class="inner-title">Siyums & Special Shiurim</div>
               <div class="inner-desc">
@@ -486,18 +488,18 @@
 
             <div class="info-box info-blue-box">
               <div class="info-item">
-                <img src="image/icon-com1.png" alt="" />
+                <img src="image/icon-com1.svg" alt="" />
                 <span>Community-wide gatherings</span>
               </div>
               <div class="info-item">
-                <img src="image/icon-com2.png" alt="" />
+                <img src="image/icon-com2.svg" alt="" />
                 <span>Milestone celebrations and special shiurim</span>
               </div>
             </div>
 
             <div class="hover-extra">
               <div class="btn-group">
-                <a href="" class="btn-white"
+                <a href="" class="btn-white open-modal"
                   >Participate <i class="fa-solid fa-arrow-right"></i
                 ></a>
                 <a href="" class="link-recordings"
@@ -519,20 +521,20 @@
               <div class="info-item">
                 <picture>
                   <source
-                    srcset="image/icon-com3_1.png"
-                    media="(max-width: 768px)"
+                    srcset="image/icon-com3_1.svg"
+                    media="(max-width: 1024px)"
                   />
-                  <img src="image/icon-com3.png" alt="" />
+                  <img src="image/icon-com3.svg" alt="" />
                 </picture>
                 <span>Immersive multi-day retreats</span>
               </div>
               <div class="info-item">
                 <picture>
                   <source
-                    srcset="image/icon-com4_1.png"
-                    media="(max-width: 768px)"
+                    srcset="image/icon-com4_1.svg"
+                    media="(max-width: 1024px)"
                   />
-                  <img src="image/icon-com4.png" alt="" />
+                  <img src="image/icon-com4.svg" alt="" />
                 </picture>
                 <span>Learning, connection, and shared experience</span>
               </div>
@@ -562,11 +564,11 @@
 
             <div class="info-box info-dark-box">
               <div class="info-item">
-                <img src="image/icon-com5.png" alt="" />
+                <img src="image/icon-com5.svg" alt="" />
                 <span>Guest-led lectures and discussions</span>
               </div>
               <div class="info-item">
-                <img src="image/icon-com5.png" alt="" />
+                <img src="image/icon-com5.svg" alt="" />
                 <span>Short-term visiting scholar programs</span>
               </div>
             </div>
@@ -593,11 +595,11 @@
 
             <div class="info-box info-orange-box">
               <div class="info-item">
-                <img src="image/icon-com7.png" alt="" />
+                <img src="image/icon-com7.svg" alt="" />
                 <span>Seasonal community gatherings</span>
               </div>
               <div class="info-item">
-                <img src="image/icon-com8.png" alt="" />
+                <img src="image/icon-com8.svg" alt="" />
                 <span>Learning and reflection around the calendar</span>
               </div>
             </div>
@@ -612,8 +614,58 @@
               </div>
             </div>
           </div>
+
+          <div class="modal-overlay" id="eventModal">
+            <div class="modal-box">
+              <span class="modal-close" id="modalClose">
+                <i class="fa-solid fa-xmark"></i
+              ></span>
+
+              <div class="modal-left">
+                <img id="modalImage" src="" alt="" />
+              </div>
+
+              <div class="modal-right">
+                <div class="form-box">
+                  <h2>Participate in Community <i>Events</i></h2>
+                  <p class="modal-desc">
+                    Let us know you're interested, and we'll follow up with
+                    details.
+                  </p>
+
+                  <div class="interest">
+                    You’re interested in: <span id="modalInterest"></span>
+                  </div>
+
+                  <input type="text" placeholder="Full Name *" disabled />
+                  <input type="email" placeholder="Email Address *" disabled />
+
+                  <div class="input-group">
+                    <input type="text" placeholder="Phone" disabled />
+                    <span class="optional-label">(Optional)</span>
+                  </div>
+
+                  <button type="submit" id="btnSubmit_Paraticipate">
+                    Participate <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                  <p class="modal-note">
+                    We’ll be in touch shortly with next steps.
+                  </p>
+                </div>
+
+                <div class="thank-box">
+                  <p class="thank-title">Thank you for your interest!</p>
+                  <p class="thank-desc">
+                    Let us know you're interested, and we'll follow up with
+                    details about upcoming events.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
+
       <!--rabbinic-leadership-->
       <section class="rabbinic-leadership" id="rabbinic-leadership">
         <div class="rabbinic-layout">
@@ -719,6 +771,8 @@
           </div>
         </div>
       </section>
+
+      <!-- support-schedule -->
       <section class="support-schedule" id="support-schedule">
         <article class="schedule">
           <p class="schedule-title">Schedule of Learning</p>
@@ -833,7 +887,7 @@
                   </div>
 
                   <div class="inner-item">
-                    <div class="inner-price">$5,000</div>
+                    <div class="inner-price">$5,600</div>
                     <div class="inner-title">Monthly Sponsorship</div>
                   </div>
 
@@ -896,6 +950,7 @@
         </div>
       </div>
     </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="js/script.js"></script>
   </body>
