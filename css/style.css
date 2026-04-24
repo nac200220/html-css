@@ -47,6 +47,10 @@ a {
   text-decoration: none;
 }
 
+a:hover {
+  color: #5381a9;
+}
+
 header {
   font-family: "Urbanist", sans-serif;
   font-size: 16px;
